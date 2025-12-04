@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-M">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minhas Receitas - Cozinha 404</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px;">
+                <img src="Gemini_Generated_Image_ipbxutipbxutipbx.png" alt="Logo" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+                Cozinha 404
+            </a>
+
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="receitas.html" class="active">Minhas Receitas</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+            <div class="hamburger-menu">&#9776;</div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <div class="recipe-gallery">
+            <h1>Todas as Receitas</h1>
+
+            <div class="search-bar">
+                <input type="search" id="search-input-receitas" placeholder="Buscar receitas...">
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="doce">Doces</button>
+                <button class="filter-btn" data-filter="salgado">Salgados</button>
+                <button class="filter-btn" data-filter="bebida">Bebidas</button>
+            </div>
+
+            <div class="recipe-grid" id="recipe-grid-receitas">
+                
+                <a href="bolo-caneca.html" class="recipe-card" data-category="doce">
+                    <img src="https://docerar.pt/wp-content/uploads/2025/01/bolo-de-chocolate-na-caneca.jpg" alt="Bolo de Caneca">
+                    <h3>Bolo de Caneca</h3>
+                    <p>Rápido e fácil, pronto em 3 minutos no micro-ondas.</p>
+                </a>
+
+                <a href="brigadeiro.html" class="recipe-card" data-category="doce">
+                    <img src="https://s2-receitas.glbimg.com/hT_mwWzl5dBsGdINZKnU2GFt3iI=/0x0:1920x1080/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_1f540e0b94d8437dbbc39d567a1dee68/internal_photos/bs/2023/O/6/O6gVqvQ02RbAo8TPZGcQ/brigadeiro-receita.jpg" alt="Brigadeiro">
+                    <h3>Brigadeiro "Gala-Mega"</h3>
+                    <p>O clássico brigadeiro de panela que todo mundo ama.</p>
+                </a>
+
+                <a href="cafe-gelado.html" class="recipe-card" data-category="bebida">
+                    <img src="https://static.itdg.com.br/images/1200-630/efb5ad7c42f081c11ca5cfe8fae97a67/cafe-gelado.jpg" alt="Café Gelado">
+                    <h3>Café Gelado</h3>
+                    <p>Perfeito para refrescar sua tarde com muito sabor.</p>
+                </a>
+
+                <a href="frango-batata.html" class="recipe-card" data-category="salgado">
+                    <img src="https://sabores-new.s3.amazonaws.com/public/2024/11/frango-assado-com-batata.jpg" alt="Frango com Batata">
+                    <h3>Frango com Batata</h3>
+                    <p>Um assado suculento para o almoço de domingo.</p>
+                </a>
+                
+                <a href="pudim.html" class="recipe-card" data-category="doce">
+                    <img src="https://s2-receitas.glbimg.com/jK-kMTPr3Yzex9P93zqt4DSsFXo=/0x0:1366x768/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_1f540e0b94d8437dbbc39d567a1dee68/internal_photos/bs/2023/z/0/RsipkzTEu0Y1PGiavCpA/pudim-de-leite-condensado.jpg" alt="Pudim de Leite">
+                    <h3>Pudim de Leite</h3>
+                    <p>Receita tradicional de pudim sem furinhos.</p>
+                </a>
+
+                <a href="pao-de-queijo.html" class="recipe-card" data-category="salgado">
+                    <img src="https://receitinhasdadani.com.br/wp-content/uploads/2025/01/Pao-de-queijo-mineiro--1140x720.jpeg" alt="Pão de Queijo">
+                    <h3>Pão de Queijo</h3>
+                    <p>Aprenda a fazer o verdadeiro pão de queijo mineiro.</p>
+                </a>
+
+            </div>
+            
+            <p class="no-results" id="no-results-receitas" style="display: none;">Nenhuma receita encontrada para sua busca.</p>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Email: cozinha404@gmail.com</p>
+            <p>Instagram: @Cozinha404</p>
+        </div>
+    </footer>
+
+    <script src="scripts.js" defer></script>
+</body>
+</html>

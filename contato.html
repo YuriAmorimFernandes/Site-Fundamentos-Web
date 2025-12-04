@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-M">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozinha 404 - Contato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px;">
+                <img src="Gemini_Generated_Image_ipbxutipbxutipbx.png" alt="Logo" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+                Cozinha 404
+            </a>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="receitas.html">Minhas Receitas</a>
+                <a href="sobre.html">Sobre</a> <a href="contato.html">Contato</a>
+            </nav>
+            <div class="hamburger-menu">&#9776;</div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Entre em Contato</h1>
+        
+        <form class="contact-form" action="#" method="post">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="8" required></textarea>
+            
+            <div class="form-buttons">
+                <button type="reset" class="btn-secondary">Excluir</button>
+                <button type="submit" class="btn">Enviar</button>
+            </div>
+        </form>
+
+        <section class="contact-info">
+            <h2>Outras formas de contato</h2>
+            <p>Email: cozinha404@gmail.com</p>
+            <p>Instagram: <a href="#">@Cozinha404</a></p>
+        </section>
+        
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Email: cozinha404@gmail.com</p>
+            <p>Instagram: @Cozinha404</p>
+        </div>
+    </footer>
+
+    <script src="scripts.js" defer></script>
+</body>
+</html>

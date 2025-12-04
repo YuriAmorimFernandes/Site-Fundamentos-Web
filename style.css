@@ -1,0 +1,500 @@
+/* Configurações Globais com nova paleta de cores */
+:root {
+    --cor-principal: #f97316; /* Laranja vibrante (Tailwind Orange 600) */
+    --cor-principal-hover: #ea580c; /* Laranja mais escuro para hover (Tailwind Orange 700) */
+    --cor-texto: #262626; /* Um cinza escuro, ligeiramente mais suave que o preto */
+    --cor-fundo: #fffcf7; /* Fundo levemente creme/pêssego */
+    --cor-header-footer: #fff;
+    --borda-raio: 8px;
+    --sombra-caixa: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    color: var(--cor-principal);
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+    line-height: 1.2;
+}
+
+/* Cabeçalho e Navegação */
+.navbar {
+    background-color: var(--cor-header-footer);
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+    box-shadow: var(--sombra-caixa);
+    position: sticky; /* Faz o menu grudar no topo */
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--cor-texto);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    color: #555;
+    font-weight: 500;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: var(--cor-principal);
+    border-bottom-color: var(--cor-principal);
+}
+
+.hamburger-menu {
+    display: none; /* Aparece só no mobile */
+    font-size: 1.8rem;
+    cursor: pointer;
+    user-select: none; /* Impede seleção do ícone */
+}
+
+/* Botão Padrão */
+.btn {
+    display: inline-block;
+    background-color: var(--cor-principal);
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: var(--borda-raio);
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: var(--cor-principal-hover); /* Usando a nova variável hover */
+}
+
+.btn-secondary {
+    background-color: #ccc;
+    color: #333;
+}
+.btn-secondary:hover {
+    background-color: #bbb;
+}
+
+/* Hero (Área de Destaque) - index.html */
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://via.placeholder.com/1200x400?text=Imagem+Grande+Pudim');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 80px 0;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* Barra de Busca - index.html */
+.search-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.search-bar input[type="search"] {
+    flex-grow: 1;
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: var(--borda-raio);
+}
+
+.search-bar button {
+    padding: 0 20px;
+    font-size: 1.2rem;
+    border: 1px solid #ddd;
+    background-color: #f4f4f4;
+    cursor: pointer;
+    border-radius: var(--borda-raio);
+}
+.search-bar .filters-btn {
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-align: center;
+    white-space: nowrap; /* Impede que o texto quebre */
+}
+
+/* Formulário de Busca (index.html) */
+#search-form-index {
+    display: flex;
+    flex-grow: 1;
+}
+#search-form-index input {
+    border-radius: var(--borda-raio) 0 0 var(--borda-raio);
+    border-right: none;
+}
+#search-form-index button {
+     border-radius: 0 var(--borda-raio) var(--borda-raio) 0;
+}
+
+
+/* Seção de Receitas (Grid) - index.html & receitas.html */
+.recipe-section, .recipe-gallery {
+    padding-bottom: 40px;
+}
+
+.recipe-section h2, .recipe-gallery h2, .container h1 {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.recipe-card {
+    background-color: #fff;
+    border-radius: var(--borda-raio);
+    box-shadow: var(--sombra-caixa);
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--cor-texto);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recipe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.recipe-card h3 {
+    padding: 15px 20px 5px 20px;
+    margin: 0;
+}
+
+.recipe-card p {
+    padding: 0 20px 20px 20px;
+    margin: 0;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Filtros - receitas.html */
+.filters {
+    text-align: center;
+    margin-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.filter-btn {
+    background-color: #f0f0f0;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.filter-btn:hover {
+    background-color: #ddd;
+}
+.filter-btn.active {
+    background-color: var(--cor-principal);
+    color: #fff;
+}
+
+/* Página de Contato - contato.html */
+.contact-form {
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: var(--borda-raio);
+    box-shadow: var(--sombra-caixa);
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: var(--borda-raio);
+    box-sizing: border-box; 
+    font-size: 1rem;
+    font-family: inherit;
+}
+/* Foco do formulário na cor principal */
+.contact-form input[type="text"]:focus,
+.contact-form input[type="email"]:focus,
+.contact-form textarea:focus {
+    border-color: var(--cor-principal);
+    box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.2);
+    outline: none;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.form-buttons button {
+    flex-grow: 1;
+    font-size: 1rem;
+}
+
+.contact-info {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Rodapé */
+.footer {
+    background-color: #333;
+    color: #eee;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 40px;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
+
+/* ========================================= */
+/* === PÁGINA DE RECEITA (Detalhe) === */
+/* ========================================= */
+
+.recipe-detail h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.recipe-image-large {
+    width: 100%;
+    max-width: 700px; /* Limita o tamanho da imagem */
+    margin: 0 auto 25px auto;
+    border-radius: var(--borda-raio);
+    box-shadow: var(--sombra-caixa);
+}
+
+.recipe-description {
+    font-size: 1.15rem;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    color: #555;
+}
+
+.recipe-content-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Coluna única em mobile */
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto 40px auto;
+}
+
+.ingredients, .instructions {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: var(--borda-raio);
+    box-shadow: var(--sombra-caixa);
+}
+
+.ingredients h2, .instructions h2 {
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--cor-principal); /* Borda no H2 com a cor principal */
+    padding-bottom: 10px;
+}
+
+.ingredients ul, .instructions ol {
+    padding-left: 20px;
+}
+
+.ingredients li, .instructions li {
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+/* ========================================= */
+/* === PÁGINA "SOBRE" === */
+/* ========================================= */
+.about-page {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: var(--borda-raio);
+    box-shadow: var(--sombra-caixa);
+    max-width: 900px;
+    margin: 20px auto;
+}
+/* No seu arquivo style.css, procure por esta parte e substitua: */
+
+.about-image {
+    width: 200px; /* Define um tamanho fixo pequeno */
+    height: 200px; /* Mantém quadrado para ser um ícone */
+    border-radius: 50%; /* Deixa a imagem redonda */
+    display: block; /* Garante que fique em uma linha própria */
+    margin: 0 auto 25px auto; /* Centraliza horizontalmente e dá margem abaixo */
+    box-shadow: var(--sombra-caixa); /* Adiciona uma sombra suave para destaque */
+}
+.about-page h2 {
+    color: var(--cor-principal); /* Título "Sobre" na cor principal */
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+.about-page p {
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+}
+
+/* ========================================= */
+/* === UTILITÁRIOS (JS) === */
+/* ========================================= */
+.no-results {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #777;
+    margin-top: 30px;
+}
+
+
+/* Responsividade */
+@media (min-width: 768px) {
+    /* Passa para 2 colunas em telas maiores */
+    .recipe-content-grid {
+        grid-template-columns: 1fr 1.5fr; /* Coluna de ingredientes menor */
+    }
+
+    .navbar nav {
+        display: flex; 
+    }
+    .hamburger-menu {
+        display: none; 
+    }
+    
+    .form-buttons {
+        flex-direction: row;
+    }
+}
+
+@media (max-width: 767px) {
+    .navbar nav {
+        display: none; /* Esconde o menu normal */
+        /* Adições para o menu mobile */
+        flex-direction: column;
+        width: 100%;
+        background-color: var(--cor-header-footer);
+        position: absolute;
+        top: 65px; /* Altura do navbar, ajuste se necessário */
+        left: 0;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        padding: 10px 0;
+        border-top: 1px solid #eee;
+    }
+
+    /* !! ISSO FOI ADICIONADO !! */
+    .navbar nav.active {
+        display: flex; /* Mostra o menu quando ativo */
+    }
+    /* !! FIM DA ADIÇÃO !! */
+
+
+    .navbar nav a {
+        text-align: center;
+        padding: 15px;
+        border-bottom: 1px solid #f0f0f0;
+    }
+    .navbar nav a:hover {
+        background-color: var(--cor-fundo);
+        border-bottom-color: #f0f0f0;
+    }
+    .navbar nav a:last-child {
+        border-bottom: none;
+    }
+
+
+    .hamburger-menu {
+        display: block; /* Mostra o ícone hamburger */
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .search-bar {
+        flex-direction: column;
+    }
+}
